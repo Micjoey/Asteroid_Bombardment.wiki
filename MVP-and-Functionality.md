@@ -12,3 +12,11 @@ A start game screen will greet users with instructions off to the left-hand side
 ## Bonus MVP
 * character can shoot the asteroids to destroy them
 * Asteroids being able to bounce
+
+
+# Wireframe
+## Entryfile
+![Entry Wireframe](https://github.com/Micjoey/Asteroid_Bombardment/blob/master/dirc/Screen%20Shot%202020-01-27%20at%208.48.31%20AM.png)
+
+## Start Gameplay Wireframe
+![Gameplay Wireframe](https://github.com/Micjoey/Asteroid_Bombardment/blob/master/dirc/Screen%20Shot%202020-01-27%20at%208.48.47%20AM.png)
