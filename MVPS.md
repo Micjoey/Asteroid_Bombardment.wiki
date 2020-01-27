@@ -9,6 +9,6 @@ A start game screen will greet users with instructions off to the left-hand side
 * Getting the player to move side to side
 * Give an asteroid/moon theme to the objects and background
 ---
-# # Bonus MVP
+## Bonus MVP
 * character can shoot the asteroids to destroy them
 * Asteroids being able to bounce
